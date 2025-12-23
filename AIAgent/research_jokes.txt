@@ -1,0 +1,25 @@
+Research Jokes — AI news (compiled Dec 21, 2025)
+
+1) Joke (OpenAI — personalization & images):
+ChatGPT now has sliders for warmth, enthusiasm and emoji use — finally a settings menu where you can choose "mildly amused" for emails and "overenthusiastic Hallmark narrator" for your group chat. Also the new image tools claim to make precise edits and even holiday transformations, so if your selfie turns into Santa, don't blame the beard — blame Sora. 
+
+Sources:
+- The Verge: "ChatGPT will now let you pick how nice it is" (Dec 2025)
+- OpenAI: "The new ChatGPT Images is here" (Dec 16, 2025)
+- NDTV / Times of India reporting on Sam Altman tease (Dec 20–21, 2025)
+
+2) Joke (Google — Gemini replacing Assistant):
+Google's Gemini is slated to replace Google Assistant on Android in 2026 — which means soon your phone will be less "Hey Google" and more "Hey, here's an existential explanation of why you have 4,382 unread tabs." They pushed the timeline into 2026 — guess even AI needs a holiday break to finish its small talk polishing. 
+
+Sources:
+- The Verge: "Gemini isn’t replacing Google Assistant on Android just yet" (Dec 19, 2025)
+- 9to5Google: "Gemini will replace Google Assistant on Android in 2026" (Dec 19, 2025)
+
+3) Joke (Meta — Llama 4 & AI glasses):
+Meta says Llama 4 and a new line of AI glasses are part of its push for "personal superintelligence" — great, now my sunglasses can not only make me look cool but also interrupt my conversations with helpful notifications like "you should have said that better." At least the glasses will have better battery life to outlast my patience. 
+
+Sources:
+- Meta Newsroom: "AI Breakthroughs, Our Most Advanced Glasses, and More: Meta’s 2025 Highlights" (Dec 19, 2025)
+- EssilorLuxottica press release on Oakley Meta (June 20, 2025)
+
+(End of file)
